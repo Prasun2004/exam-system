@@ -75,7 +75,7 @@ export const syllabus = {
       subtopics: [
         "Human Anatomy", "Human Physiology", "Blood Circulation", "Respiratory System",
         "Digestive System", "Endocrine System", "Reproductive System", "Nervous System",
-        "Health Education", "Community Health"
+        "Health Education", "Community Health","bone  formation and bone cell","brain","cardiovascular system"
       ]
     },
     {
